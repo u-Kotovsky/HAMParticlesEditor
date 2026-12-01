@@ -29,9 +29,10 @@ Material:
     - _Frequency: 1
     - _Offset: 0
     - _Power: 1
-    - _Slider1: 0
+    - _Slider1: 1
     - _Speed: 40.55
     m_Colors:
     - _Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _ProgramTime: {r: 0.88952065, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

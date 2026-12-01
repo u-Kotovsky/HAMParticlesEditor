@@ -1,9 +1,12 @@
-using UnityEngine;
-using UnityEditor;
 using System.Reflection;
+using UnityEditor;
+using UnityEngine;
+
 // Code based on ParticleVolumeMeshGeneratorWindow.cs from GPUParticleVolumes
-namespace HAMParticles {
-    public class HAMParticleMeshGeneratorWindow : EditorWindow {
+namespace HAMEditor.HAMParticles.Editor
+{
+    public class HAMParticleMeshGeneratorWindow : EditorWindow
+    {
         private int particleCount = 100;
         private int rowCount = 10;
         private int columnCount = 10;
@@ -28,7 +31,8 @@ namespace HAMParticles {
             window.Show();
         }
 
-        private void OnGUI() {
+        private void OnGUI()
+        {
             EditorGUILayout.LabelField("Simple Particle Volume Mesh Generator", EditorStyles.boldLabel);
             EditorGUILayout.Space();
 
@@ -56,7 +60,8 @@ namespace HAMParticles {
             }
         }
 
-        private void GenerateAndSave() {
+        private void GenerateAndSave()
+        {
             string defaultName = $"HAMParticles_{particleCount}_{rowCount}x{columnCount}.asset";
 
             string path = EditorUtility.SaveFilePanelInProject(
@@ -87,7 +92,9 @@ namespace HAMParticles {
                 AssetDatabase.Refresh();
 
                 EditorUtility.DisplayDialog("Done", $"Mesh has been saved:\n{path}", "OK");
-            } finally {
+            } 
+            finally 
+            {
                 EditorUtility.ClearProgressBar();
             }
         }
@@ -221,9 +228,11 @@ namespace HAMParticles {
             return mesh;
         }
 
-        //
-        // Utility: center editor window
-        //
+        /// <summary>
+        /// Utility: center editor window
+        /// </summary>
+        /// <param name="size"></param>
+        /// <returns></returns>
         private static Rect GetCenteredRect(Vector2 size) {
             Rect main = GetEditorMainWindowRect();
             float w = size.x;
@@ -237,9 +246,12 @@ namespace HAMParticles {
             );
         }
 
-        // Reflectively get the main editor window rect
+        /// <summary>
+        /// Reflectively get the main editor window rect
+        /// </summary>
+        /// <returns></returns>
         private static Rect GetEditorMainWindowRect() {
-            var type = typeof(Editor).Assembly.GetType("UnityEditor.ContainerWindow");
+            var type = typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.ContainerWindow");
             var showModeField = type?.GetField("m_ShowMode",
                 BindingFlags.NonPublic | BindingFlags.Instance);
             var positionProp = type?.GetProperty("position",

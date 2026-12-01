@@ -66,9 +66,12 @@ Shader "HAM Particles/CRT 2D/Depth"
                 
                 //depth = 1.5- length(1.5 - i.crt_uv.y); // angle
                 // the wall
+                depth = length(i.crt_uv.y);
                 //depth = 1- length(.5 - i.crt_uv.y)*2;
                 
-                float4 outColor = float4((float3)depth,1);
+                //float4 outColor = float4((float3)depth,1);
+                //float4 outColor = float4(depth,0,0,1);
+                float4 outColor = float4(depth,depth,depth,1);
                 
                 return saturate(outColor); // alpha is used for HAM color shader to determine, draw color here or not
             }

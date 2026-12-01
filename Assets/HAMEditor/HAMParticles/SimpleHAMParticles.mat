@@ -7,13 +7,14 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: GPU Particle Volumes_Simple HAM
+  m_Name: SimpleHAMParticles
   m_Shader: {fileID: 4800000, guid: 6bdf77d5a9f69044fbdb29b8cb1a6fc7, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - HAM_MODE
+  m_InvalidKeywords:
   - SNOW_USE_LIGHTVOLUMES
-  m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -25,29 +26,35 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _HAMColorTex:
-        m_Texture: {fileID: 8400000, guid: 29fb41a2beadf55408f59c549f1ebc03, type: 2}
+        m_Texture: {fileID: 8600000, guid: c5dff4ecdb475c44a8f81899086c6736, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _HAMDepthTex:
-        m_Texture: {fileID: 8400000, guid: b302d6ff4b3dd274698acb7b2b6ff401, type: 2}
+        m_Texture: {fileID: 8600000, guid: 2b8daa1ed82c19c41a9e5e4091f884aa, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HAMXYZBiasTex:
+        m_Texture: {fileID: 8600000, guid: 8684e5c7dd0cf724696cc9eb4831ed8d, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 0c20d039f82da304ba056550dab72300, type: 3}
+        m_Texture: {fileID: 2800000, guid: 3dab6bd1cc37e2641b2e446042f400db, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    m_Ints: []
+    m_Ints:
+    - _HAMMode: 1
     m_Floats:
     - _Amplitude: 1
     - _ClipBrightness: 3
     - _DrawDistance: 1
     - _EdgeFade: 0
     - _Frequency: 0.12
-    - _Size: 0.01
+    - _Size: 0.05
     - _SizeRandomize: 0
     - _UseLightVolumes: 1
-    - _VisibleAmount: 1
+    - _VisibleAmount: 0.996
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _HAMScale: {r: 1, g: 3, b: 1, a: 1}
+    - _HAMScale: {r: 1, g: 0.5, b: 1, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1

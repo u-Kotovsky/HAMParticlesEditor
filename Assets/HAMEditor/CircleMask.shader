@@ -51,10 +51,14 @@ Shader "HAM Particles/CRT 2D/Circle Mask"
             
             float4 frag(crt_v2f i) : SV_Target
             {
-                float4 mainColor = tex2D(_MainTex, i.crt_uv.xy);
+                float4 mainColor = tex2D(_MainTex, i.crt_uv.xy)*_Color;
                 float4 mask = tex2D(_MaskTex, i.crt_uv.xy); // use alpha for clearing thing out
                 float4 bias = tex2D(_BiasTex, i.crt_uv.xy); // use alpha for clearing thing out
+                //return float4(bias);
                 
+                //float3 col = palette(bias.z*2, float3(1,0,0),float3(1,1,0),float3(0,1,0),float3(0,0,1));
+                
+                //mainColor.xyz = col;
                 
                 // single texel
                 //float2 texelSize = (float2)1/i.crt_uv.zw;
