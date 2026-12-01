@@ -80,14 +80,14 @@ namespace UnityEditorInternal.Enemeteen
             var propertyPaths = new List<string>();
             string basePropertyPath = kMaterialPrefix + materialProp.name;
 
-            if (materialProp.type == MaterialProperty.PropType.Texture)
+            if (materialProp.propertyType == UnityEngine.Rendering.ShaderPropertyType.Texture)
             {
                 propertyPaths.Add(basePropertyPath + "_ST.x");
                 propertyPaths.Add(basePropertyPath + "_ST.y");
                 propertyPaths.Add(basePropertyPath + "_ST.z");
                 propertyPaths.Add(basePropertyPath + "_ST.w");
             }
-            else if (materialProp.type == MaterialProperty.PropType.Color)
+            else if (materialProp.propertyType == UnityEngine.Rendering.ShaderPropertyType.Color)
             {
                 propertyPaths.Add(basePropertyPath + ".r");
                 propertyPaths.Add(basePropertyPath + ".g");
@@ -130,31 +130,31 @@ namespace UnityEditorInternal.Enemeteen
         static public bool ApplyMaterialModificationToAnimationRecording(MaterialProperty materialProp, int changedMask, Renderer target, object oldValue)
         {
             bool applied = false;
-            switch (materialProp.type)
+            switch (materialProp.propertyType)
             {
-                case MaterialProperty.PropType.Color:
+                case UnityEngine.Rendering.ShaderPropertyType.Color:
                     SetupMaterialPropertyBlock(materialProp, changedMask, target);
                     applied = ApplyMaterialModificationToAnimationRecording(MaterialPropertyToPropertyModifications(materialProp, target, (Color)oldValue));
                     if (!applied)
                         TearDownMaterialPropertyBlock(target);
                     return applied;
 
-                case MaterialProperty.PropType.Vector:
+                case UnityEngine.Rendering.ShaderPropertyType.Vector:
                     SetupMaterialPropertyBlock(materialProp, changedMask, target);
                     applied = ApplyMaterialModificationToAnimationRecording(MaterialPropertyToPropertyModifications(materialProp, target, (Vector4)oldValue));
                     if (!applied)
                         TearDownMaterialPropertyBlock(target);
                     return applied;
 
-                case MaterialProperty.PropType.Float:
-                case MaterialProperty.PropType.Range:
+                case UnityEngine.Rendering.ShaderPropertyType.Float:
+                case UnityEngine.Rendering.ShaderPropertyType.Range:
                     SetupMaterialPropertyBlock(materialProp, changedMask, target);
                     applied = ApplyMaterialModificationToAnimationRecording(MaterialPropertyToPropertyModifications(materialProp, target, (float)oldValue));
                     if (!applied)
                         TearDownMaterialPropertyBlock(target);
                     return applied;
 
-                case MaterialProperty.PropType.Texture:
+                case UnityEngine.Rendering.ShaderPropertyType.Texture:
                 {
                     if (MaterialProperty.IsTextureOffsetAndScaleChangedMask(changedMask))
                     {
@@ -175,17 +175,17 @@ namespace UnityEditorInternal.Enemeteen
 
         static public PropertyModification[] MaterialPropertyToPropertyModifications(MaterialProperty materialProp, Renderer target)
         {
-            switch (materialProp.type)
+            switch (materialProp.propertyType)
             {
-                case MaterialProperty.PropType.Color:
+                case UnityEngine.Rendering.ShaderPropertyType.Color:
                     return MaterialPropertyToPropertyModifications(materialProp, target, materialProp.colorValue);
-                case MaterialProperty.PropType.Vector:
+                case UnityEngine.Rendering.ShaderPropertyType.Vector:
                     return MaterialPropertyToPropertyModifications(materialProp, target, materialProp.vectorValue);
-                case MaterialProperty.PropType.Float:
-                case MaterialProperty.PropType.Range:
+                case UnityEngine.Rendering.ShaderPropertyType.Float:
+                case UnityEngine.Rendering.ShaderPropertyType.Range:
                     return MaterialPropertyToPropertyModifications(materialProp, target, materialProp.floatValue);
 
-                case MaterialProperty.PropType.Texture:
+                case UnityEngine.Rendering.ShaderPropertyType.Texture:
                 {
                     string name = materialProp.name + "_ST";
                     return MaterialPropertyToPropertyModifications(name, target, materialProp.vectorValue);

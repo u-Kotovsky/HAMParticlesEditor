@@ -43,10 +43,10 @@ namespace UnityEditorInternal.Enemeteen {
 			m_NeedRefreshRows = true;
 		}
 
-		private TreeViewItem AddGameObjectToHierarchy(GameObject gameObject, GameObject rootGameObject, AnimationClip animationClip, TreeViewItem parent) {
+		private TreeViewItem<int> AddGameObjectToHierarchy(GameObject gameObject, GameObject rootGameObject, AnimationClip animationClip, TreeViewItem parent) {
 			string path = AnimationUtility.CalculateTransformPath(gameObject.transform, rootGameObject.transform);
 			AddCurvesPopupGameObjectNode node = new AddCurvesPopupGameObjectNode(gameObject, parent, gameObject.name);
-			List<TreeViewItem> childNodes = new List<TreeViewItem>();
+			List<TreeViewItem<int>> childNodes = new List<TreeViewItem<int>>();
 
 			if (m_RootItem == null)
 				m_RootItem = node;
@@ -63,7 +63,7 @@ namespace UnityEditorInternal.Enemeteen {
 				if (curveBinding.propertyName == "m_IsActive") {
 					// Don't show for the root go
 					if (curveBinding.path != "") {
-						TreeViewItem newNode = CreateNode(singleObjectBindings.ToArray(), node);
+						TreeViewItem<int> newNode = CreateNode(singleObjectBindings.ToArray(), node);
 						if (newNode != null)
 							childNodes.Add(newNode);
 						singleObjectBindings.Clear();
@@ -111,17 +111,17 @@ namespace UnityEditorInternal.Enemeteen {
 				// Iterate over all child GOs
 				for (int i = 0; i < gameObject.transform.childCount; i++) {
 					Transform childTransform = gameObject.transform.GetChild(i);
-					TreeViewItem childNode = AddGameObjectToHierarchy(childTransform.gameObject, rootGameObject, animationClip, node);
+					TreeViewItem<int> childNode = AddGameObjectToHierarchy(childTransform.gameObject, rootGameObject, animationClip, node);
 					if (childNode != null)
 						childNodes.Add(childNode);
 				}
 			}
 
-			TreeViewUtility.SetChildParentReferences(childNodes, node);
+			TreeViewUtility<int>.SetChildParentReferences(childNodes, node);
 			return node;
 		}
 
-		private TreeViewItem AddScriptableObjectToHierarchy(ScriptableObject scriptableObject, AnimationClip clip, TreeViewItem parent) {
+		private TreeViewItem<int> AddScriptableObjectToHierarchy(ScriptableObject scriptableObject, AnimationClip clip, TreeViewItem parent) {
 			EditorCurveBinding[] allCurveBindings = AnimationUtility.GetAnimatableBindings(scriptableObject);
 			EditorCurveBinding[] availableBindings = allCurveBindings.Where(c => !AnimationWindowUtility.IsCurveCreated(clip, c)).ToArray();
 
@@ -162,7 +162,7 @@ namespace UnityEditorInternal.Enemeteen {
 			TreeViewItem node = new AddCurvesPopupObjectNode(parentNode, path, GetClassName(curveBindings[0]));
 			node.icon = GetIcon(curveBindings[0]);
 
-			List<TreeViewItem> childNodes = new List<TreeViewItem>();
+			List<TreeViewItem<int>> childNodes = new List<TreeViewItem<int>>();
 			List<EditorCurveBinding> singlePropertyBindings = new List<EditorCurveBinding>();
 
 			for (int i = 0; i < curveBindings.Length; i++) {
@@ -172,7 +172,7 @@ namespace UnityEditorInternal.Enemeteen {
 
 				// We expect curveBindings to come sorted by propertyname
 				if (i == curveBindings.Length - 1 || AnimationWindowUtility.GetPropertyGroupName(curveBindings[i + 1].propertyName) != AnimationWindowUtility.GetPropertyGroupName(curveBinding.propertyName)) {
-					TreeViewItem newNode = CreateNode(singlePropertyBindings.ToArray(), node);
+					TreeViewItem<int> newNode = CreateNode(singlePropertyBindings.ToArray(), node);
 					if (newNode != null)
 						childNodes.Add(newNode);
 					singlePropertyBindings.Clear();
@@ -181,11 +181,11 @@ namespace UnityEditorInternal.Enemeteen {
 
 			childNodes.Sort();
 
-			TreeViewUtility.SetChildParentReferences(childNodes, node);
+			TreeViewUtility<int>.SetChildParentReferences(childNodes, node);
 			return node;
 		}
 
-		private TreeViewItem CreateNode(EditorCurveBinding[] curveBindings, TreeViewItem parentNode) {
+		private TreeViewItem<int> CreateNode(EditorCurveBinding[] curveBindings, TreeViewItem<int> parentNode) {
 			var node = new AddCurvesPopupPropertyNode(parentNode, curveBindings);
 
 			// For RectTransform.position we only want .z
@@ -202,7 +202,7 @@ namespace UnityEditorInternal.Enemeteen {
 	}
 
 	internal class AddCurvesPopupGameObjectNode : TreeViewItem {
-		internal bool disabled = false;
+		internal bool disabled;
 		public AddCurvesPopupGameObjectNode(GameObject gameObject, TreeViewItem parent, string displayName)
 			: base(gameObject.GetInstanceID(), parent != null ? parent.depth + 1 : -1, parent, displayName) {
 		}
@@ -214,17 +214,16 @@ namespace UnityEditorInternal.Enemeteen {
 		}
 	}
 
-	internal class AddCurvesPopupPropertyNode : TreeViewItem {
+	internal class AddCurvesPopupPropertyNode : TreeViewItem<int> {
 		public EditorCurveBinding[] curveBindings;
 
-		public AddCurvesPopupPropertyNode(TreeViewItem parent, EditorCurveBinding[] curveBindings)
+		public AddCurvesPopupPropertyNode(TreeViewItem<int> parent, EditorCurveBinding[] curveBindings)
 			: base(curveBindings[0].GetHashCode(), parent.depth + 1, parent, AnimationWindowUtility.NicifyPropertyGroupName(curveBindings[0].type, AnimationWindowUtility.GetPropertyGroupName(curveBindings[0].propertyName))) {
 			this.curveBindings = curveBindings;
 		}
 
-		public override int CompareTo(TreeViewItem other) {
-			AddCurvesPopupPropertyNode otherNode = other as AddCurvesPopupPropertyNode;
-			if (otherNode != null) {
+		public override int CompareTo(TreeViewItem<int> other) {
+			if (other is AddCurvesPopupPropertyNode otherNode) {
 				if (displayName.Contains("Rotation") && otherNode.displayName.Contains("Position"))
 					return 1;
 				if (displayName.Contains("Position") && otherNode.displayName.Contains("Rotation"))

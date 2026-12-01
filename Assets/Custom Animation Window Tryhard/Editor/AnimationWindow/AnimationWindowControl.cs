@@ -14,7 +14,7 @@ using Object = UnityEngine.Object;
 using UnityEngine.Playables;
 using UnityEngine.Animations;
 
-using UnityEngine.Experimental.Animations;
+
 
 using Unity.Profiling;
 
@@ -625,7 +625,7 @@ namespace UnityEditorInternal.Enemeteen {
 
 					m_ClipPlayable.SetSampleRate(playing ? -1 : state.activeAnimationClip.frameRate);
 
-					#if UNITY_2021
+					#if UNITY_2021 || UNITY_6000
 						AnimationMode.SamplePlayableGraph(m_Graph, 0, time.time);
 					#else
 						AnimationMode.SamplePlayableGraph(state.activeRootGameObject, m_Graph, 0, time.time);

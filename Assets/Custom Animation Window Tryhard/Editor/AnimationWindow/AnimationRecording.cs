@@ -8,6 +8,7 @@ using System.Globalization;
 using System.Linq;
 using UnityEngine;
 using UnityEditor;
+using RotationCurveInterpolation = UnityEditor.Enemeteen.RotationCurveInterpolation;
 
 namespace UnityEditorInternal.Enemeteen {
 	internal class AnimationRecording {
@@ -476,7 +477,7 @@ namespace UnityEditorInternal.Enemeteen {
 
 			if ((clip.hideFlags & HideFlags.NotEditable) != 0)
 				return;
-
+			
 			EditorCurveBinding[] additionalBindings = RotationCurveInterpolation.RemapAnimationBindingForRotationAddKey(binding, clip);
 
 			// Add key at current frame

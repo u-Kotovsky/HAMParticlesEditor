@@ -30,7 +30,7 @@ public class AnimationSelectorWindow : EditorWindow {
 
 	private void Init(AnimationClip current, Action<AnimationClip> onSelect) {
 		m_ModalUndoGroup = Undo.GetCurrentGroup();
-		ContainerWindow.SetFreezeDisplay(freeze: true);
+		//ContainerWindow.SetFreezeDisplay(freeze: true);
 		InitListArea();
 		UpdateSearchResult((current != null) ? current.GetInstanceID() : 0);
 		this.onSelect = onSelect;
@@ -41,7 +41,7 @@ public class AnimationSelectorWindow : EditorWindow {
 		base.minSize = new Vector2(200f, 335f);
 		base.maxSize = new Vector2(10000f, 10000f);
 		Focus();
-		ContainerWindow.SetFreezeDisplay(freeze: false);
+		//ContainerWindow.SetFreezeDisplay(freeze: false);
 		m_Parent.AddToAuxWindowList();
 	}
 
@@ -70,7 +70,7 @@ public class AnimationSelectorWindow : EditorWindow {
 							 where p.name.ToLower().Contains(m_SearchField.ToLower())
 							 select p.GetInstanceID()).ToArray();
 		m_ListArea.ShowObjectsInList(instanceIDs);
-		m_ListArea.InitSelection(new int[1] { currentSelection });
+		m_ListArea.InitSelection(new EntityId[] { currentSelection });
 	}
 
 	private void ListAreaItemSelectedCallback(bool doubleClicked) {
@@ -150,7 +150,7 @@ public class AnimationSelectorWindow : EditorWindow {
 	private AnimationClip GetCurrentSelection() {
 		AnimationClip result = null;
 		if (m_ListArea != null) {
-			int[] selection = m_ListArea.GetSelection();
+			EntityId[] selection = m_ListArea.GetSelection();
 			if (selection != null && selection.Length != 0) {
 				result = (EditorUtility.InstanceIDToObject(selection[0]) as AnimationClip);
 			}
@@ -160,7 +160,7 @@ public class AnimationSelectorWindow : EditorWindow {
 
 	private void Cancel() {
 		Undo.RevertAllDownToGroup(m_ModalUndoGroup);
-		m_ListArea.InitSelection(new int[0]);
+		m_ListArea.InitSelection(Array.Empty<EntityId>());
 		Close();
 		GUI.changed = true;
 		GUIUtility.ExitGUI();

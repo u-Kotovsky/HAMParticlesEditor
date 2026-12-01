@@ -28,7 +28,7 @@ namespace UnityEditorInternal.Enemeteen {
 			warningIconStyle.margin = new RectOffset(15, 15, 15, 15);
 		}
 
-		public override void OnRowGUI(Rect rowRect, TreeViewItem node, int row, bool selected, bool focused) {
+		public override void OnRowGUI(Rect rowRect, TreeViewItem<int> node, int row, bool selected, bool focused) {
 			bool propertyPathMismatchWithHumanAvatar = false;
 			AddCurvesPopupGameObjectNode addCurvesPopupNode = node as AddCurvesPopupGameObjectNode;
 			if (addCurvesPopupNode != null) {
@@ -47,7 +47,7 @@ namespace UnityEditorInternal.Enemeteen {
 			}
 		}
 
-		private void DoAddCurveButton(Rect rowRect, TreeViewItem node) {
+		private void DoAddCurveButton(Rect rowRect, TreeViewItem<int> node) {
 			// Is it propertynode. If not, then we don't need plusButton so quit here
 			AddCurvesPopupPropertyNode hierarchyNode = node as AddCurvesPopupPropertyNode;
 			if (hierarchyNode == null || hierarchyNode.curveBindings == null || hierarchyNode.curveBindings.Length == 0)
@@ -71,7 +71,7 @@ namespace UnityEditorInternal.Enemeteen {
 			}
 		}
 
-		private void HandleContextMenu(Rect rowRect, TreeViewItem node) {
+		private void HandleContextMenu(Rect rowRect, TreeViewItem<int> node) {
 			if (Event.current.type != EventType.ContextClick)
 				return;
 
@@ -116,8 +116,8 @@ namespace UnityEditorInternal.Enemeteen {
 		}
 
 		public float GetContentWidth() {
-			IList<TreeViewItem> rows = m_TreeView.data.GetRows();
-			List<TreeViewItem> allRows = new List<TreeViewItem>();
+			IList<TreeViewItem<int>> rows = m_TreeView.data.GetRows();
+			List<TreeViewItem<int>> allRows = new List<TreeViewItem<int>>();
 			allRows.AddRange(rows);
 
 			for (int i = 0; i < allRows.Count; ++i) {
@@ -142,11 +142,11 @@ namespace UnityEditorInternal.Enemeteen {
 			return false;
 		}
 
-		public override bool BeginRename(TreeViewItem item, float delay) {
+		public override bool BeginRename(TreeViewItem<int> item, float delay) {
 			return false;
 		}
 
-		override protected Texture GetIconForItem(TreeViewItem item) {
+		override protected Texture GetIconForItem(TreeViewItem<int> item) {
 			if (item != null)
 				return item.icon;
 

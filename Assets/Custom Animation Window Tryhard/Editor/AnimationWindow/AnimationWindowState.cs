@@ -664,7 +664,7 @@ namespace UnityEditorInternal.Enemeteen {
 					m_ActiveCurvesCache = new List<AnimationWindowCurve>();
 					if (hierarchyState != null && hierarchyData != null) {
 						foreach (int id in hierarchyState.selectedIDs) {
-							TreeViewItem node = hierarchyData.FindItem(id);
+							TreeViewItem<int> node = hierarchyData.FindItem(id);
 							AnimationWindowHierarchyNode hierarchyNode = node as AnimationWindowHierarchyNode;
 
 							if (hierarchyNode == null)
@@ -714,7 +714,7 @@ namespace UnityEditorInternal.Enemeteen {
 					m_dopelinesCache = new List<DopeLine>();
 
 					if (hierarchyData != null) {
-						foreach (TreeViewItem node in hierarchyData.GetRows()) {
+						foreach (TreeViewItem<int> node in hierarchyData.GetRows()) {
 							AnimationWindowHierarchyNode hierarchyNode = node as AnimationWindowHierarchyNode;
 
 							if (hierarchyNode == null || hierarchyNode is AnimationWindowHierarchyAddButtonNode)

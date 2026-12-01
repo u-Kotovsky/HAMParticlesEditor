@@ -74,14 +74,15 @@ namespace UnityEditorInternal.Enemeteen {
 			m_TreeView.ReloadData();
 		}
 
-		virtual internal bool IsRenamingNodeAllowed(TreeViewItem node) { return true; }
+		virtual internal bool IsRenamingNodeAllowed(TreeViewItem<int> node) { return true; }
 
 		public bool IsIDVisible(int id) {
 			if (m_TreeView == null)
 				return false;
 
 			var rows = m_TreeView.data.GetRows();
-			return TreeViewController.GetIndexOfID(rows, id) >= 0;
+			//var rows = m_TreeView.data.GetRows();
+			return TreeViewController.GetIndexOfID((IList<TreeViewItem<int>>)rows, id) >= 0;
 		}
 
 		public void EndNameEditing(bool acceptChanges) {

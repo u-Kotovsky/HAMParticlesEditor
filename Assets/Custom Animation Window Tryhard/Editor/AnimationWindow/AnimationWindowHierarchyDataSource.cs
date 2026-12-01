@@ -51,10 +51,10 @@ namespace UnityEditorInternal.Enemeteen {
 			childNodes.AddRange(CreateTreeFromCurves());
 			childNodes.Add(new AnimationWindowHierarchyAddButtonNode());
 
-			TreeViewUtility.SetChildParentReferences(new List<TreeViewItem>(childNodes.ToArray()), root);
+			TreeViewUtility<int>.SetChildParentReferences(new List<TreeViewItem<int>>(childNodes.ToArray()), root);
 		}
 
-		public override bool IsRenamingItemAllowed(TreeViewItem item) {
+		public override bool IsRenamingItemAllowed(TreeViewItem<int> item) {
 			if (item is AnimationWindowHierarchyAddButtonNode || item is AnimationWindowHierarchyMasterNode || item is AnimationWindowHierarchyClipNode)
 				return false;
 
@@ -116,7 +116,7 @@ namespace UnityEditorInternal.Enemeteen {
 				childNodes.Add(childNode);
 			}
 
-			TreeViewUtility.SetChildParentReferences(new List<TreeViewItem>(childNodes.ToArray()), node);
+			TreeViewUtility<int>.SetChildParentReferences(new List<TreeViewItem<int>>(childNodes.ToArray()), node);
 			return node;
 		}
 

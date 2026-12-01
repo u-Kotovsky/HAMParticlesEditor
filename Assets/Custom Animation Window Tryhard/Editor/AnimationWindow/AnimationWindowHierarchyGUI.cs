@@ -551,7 +551,7 @@ namespace UnityEditorInternal.Enemeteen {
 				curveBindings[i] = activeCurves[i].binding;
 			}
 
-			RotationCurveInterpolation.SetInterpolation(state.activeAnimationClip, curveBindings, mode);
+			UnityEditor.AnimationWindowBuiltin.RotationCurveInterpolation.SetInterpolation(state.activeAnimationClip, curveBindings, mode);
 			MaintainTreeviewStateAfterRotationInterpolation(mode);
 			state.hierarchyData.ReloadData();
 		}
@@ -700,7 +700,7 @@ namespace UnityEditorInternal.Enemeteen {
 			return new Vector2(1, height);
 		}
 
-		float GetTopPixelOfRow(int row, IList<TreeViewItem> rows) {
+		float GetTopPixelOfRow(int row, IList<TreeViewItem<int>> rows) {
 			float top = 0f;
 			for (int i = 0; i < row && i < rows.Count; i++) {
 				AnimationWindowHierarchyNode node = rows[i] as AnimationWindowHierarchyNode;
@@ -719,12 +719,12 @@ namespace UnityEditorInternal.Enemeteen {
 			return new Rect(0, (float) hierarchyNode.topPixel, rowWidth, rowHeight);
 		}
 
-		public override void OnRowGUI(Rect rowRect, TreeViewItem node, int row, bool selected, bool focused) {
+		public override void OnRowGUI(Rect rowRect, TreeViewItem<int> node, int row, bool selected, bool focused) {
 			AnimationWindowHierarchyNode hierarchyNode = node as AnimationWindowHierarchyNode;
 			DoNodeGUI(rowRect, hierarchyNode, selected, focused, row);
 		}
 
-		override public bool BeginRename(TreeViewItem item, float delay) {
+		override public bool BeginRename(TreeViewItem<int> item, float delay) {
 			m_RenamedNode = item as AnimationWindowHierarchyNode;
 
 			GameObject rootGameObject = null;
@@ -763,7 +763,7 @@ namespace UnityEditorInternal.Enemeteen {
 			m_RenamedNode = null;
 		}
 
-		override protected Texture GetIconForItem(TreeViewItem item) {
+		override protected Texture GetIconForItem(TreeViewItem<int> item) {
 			if (item != null)
 				return item.icon;
 
