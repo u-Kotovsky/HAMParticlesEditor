@@ -242,6 +242,231 @@ Transform:
   - {fileID: 1024872119}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &157271715
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 157271716}
+  - component: {fileID: 157271719}
+  - component: {fileID: 157271718}
+  - component: {fileID: 157271717}
+  m_Layer: 0
+  m_Name: Plane
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &157271716
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 157271715}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1790232217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &157271717
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 157271715}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &157271718
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 157271715}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 23b710755eb4e3040b880ef291d8f034, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &157271719
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 157271715}
+  m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &180506388
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 180506389}
+  - component: {fileID: 180506392}
+  - component: {fileID: 180506391}
+  - component: {fileID: 180506390}
+  m_Layer: 0
+  m_Name: Cube
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &180506389
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180506388}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.3879928, y: 0.38544586, z: 0.24495433, w: 0.80055636}
+  m_LocalPosition: {x: -1.12, y: 1.93, z: 0.3899994}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1868485533}
+  m_LocalEulerAnglesHint: {x: 25.619, y: 63.539, z: 50.056}
+--- !u!65 &180506390
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180506388}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &180506391
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180506388}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &180506392
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180506388}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -879,6 +1104,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1403854477
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1403854478}
+  - component: {fileID: 1403854480}
+  - component: {fileID: 1403854479}
+  m_Layer: 0
+  m_Name: Plane (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1403854478
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403854477}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -7.47, y: 0, z: 13.470001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1550297397}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &1403854479
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403854477}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 44dfe6ac820e7a04a87b06c0505a036d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1403854480
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403854477}
+  m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1473545349
 GameObject:
   m_ObjectHideFlags: 0
@@ -972,6 +1287,176 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1550297396
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1550297397}
+  m_Layer: 0
+  m_Name: data_preview
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1550297397
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550297396}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1730162983}
+  - {fileID: 1403854478}
+  m_Father: {fileID: 1790232217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1553050979
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1553050980}
+  - component: {fileID: 1553050983}
+  - component: {fileID: 1553050982}
+  - component: {fileID: 1553050981}
+  m_Layer: 0
+  m_Name: Camera_Color
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1553050980
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1553050979}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2031371566}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1553050981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1553050979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!81 &1553050982
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1553050979}
+  m_Enabled: 1
+--- !u!20 &1553050983
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1553050979}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.1
+  far clip plane: 4
+  field of view: 60
+  orthographic: 1
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 8400000, guid: 296da7bb5ed791241bb75d7ba584bd50, type: 2}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
 --- !u!1 &1700248708
 GameObject:
   m_ObjectHideFlags: 0
@@ -1076,6 +1561,233 @@ MonoBehaviour:
   m_ChildScaleWidth: 1
   m_ChildScaleHeight: 1
   m_ReverseArrangement: 0
+--- !u!1 &1730162982
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1730162983}
+  - component: {fileID: 1730162985}
+  - component: {fileID: 1730162984}
+  m_Layer: 0
+  m_Name: Plane
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1730162983
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730162982}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 8.04, y: 0, z: 13.470001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1550297397}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &1730162984
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730162982}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 64d85df303296ea44a0860c5c681cef5, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1730162985
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730162982}
+  m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1732713473
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1732713474}
+  - component: {fileID: 1732713477}
+  - component: {fileID: 1732713476}
+  - component: {fileID: 1732713475}
+  m_Layer: 0
+  m_Name: Camera_Depth
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1732713474
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732713473}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2031371566}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1732713475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732713473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!81 &1732713476
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732713473}
+  m_Enabled: 1
+--- !u!20 &1732713477
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732713473}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.1
+  far clip plane: 4
+  field of view: 60
+  orthographic: 1
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 8400000, guid: 3160c86dcca57564e90cc4b2d5847f7f, type: 2}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
 --- !u!1 &1782006144
 GameObject:
   m_ObjectHideFlags: 0
@@ -1094,7 +1806,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!64 &1782006145
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1189,6 +1901,64 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!1 &1790232216
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1790232217}
+  - component: {fileID: 1790232218}
+  m_Layer: 0
+  m_Name: Setup2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1790232217
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790232216}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0, z: 30}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 157271716}
+  - {fileID: 2031371566}
+  - {fileID: 1868485533}
+  - {fileID: 1550297397}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1790232218
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790232216}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: dbc2c484fcd73ba4f9b56256ffa98bc7, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1820335503
 GameObject:
   m_ObjectHideFlags: 0
@@ -1276,6 +2046,39 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 3
   m_AspectRatio: 1.7777778
+--- !u!1 &1868485532
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1868485533}
+  m_Layer: 0
+  m_Name: root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1868485533
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1868485532}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 180506389}
+  - {fileID: 1955975823}
+  m_Father: {fileID: 1790232217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1948680762
 GameObject:
   m_ObjectHideFlags: 0
@@ -1363,6 +2166,96 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 3
   m_AspectRatio: 1.7777778
+--- !u!1 &1955975822
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1955975823}
+  - component: {fileID: 1955975825}
+  - component: {fileID: 1955975824}
+  m_Layer: 0
+  m_Name: Sphere
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1955975823
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1955975822}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.72, y: 1.93, z: 2.7400017}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1868485533}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &1955975824
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1955975822}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1955975825
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1955975822}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1992869047
 GameObject:
   m_ObjectHideFlags: 0
@@ -1511,6 +2404,39 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &2031371565
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2031371566}
+  m_Layer: 0
+  m_Name: Cams
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2031371566
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2031371565}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 4.77, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1553050980}
+  - {fileID: 1732713474}
+  m_Father: {fileID: 1790232217}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!1 &2035073898
 GameObject:
   m_ObjectHideFlags: 0
@@ -1537,7 +2463,7 @@ Transform:
   m_GameObject: {fileID: 2035073898}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3.03695, y: -0.46044, z: -8.09151}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1554,37 +2480,140 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fb9b8d00741416e42b45f918265372b3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Utilities.Animations.DirectMaterialAnimator
+  m_EditorClassIdentifier: Assembly-CSharp::HAMEditor.Animations.DirectMaterialAnimator
   targetMaterial: {fileID: 2100000, guid: 51094feeec38657489bc6b970c824a89, type: 2}
   vectors:
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
+  - rid: 3927738151219232910
+  - rid: 3927738151219232911
+  - rid: 3927738151219232912
+  - rid: 3927738151219232913
+  - rid: 3927738151219232914
+  - rid: 3927738151219232915
+  - rid: 3927738151219232916
+  - rid: 3927738151219232917
+  - rid: 3927738151219232918
+  - rid: 3927738151219232919
+  - rid: 3927738151219232920
+  - rid: 3927738151219232921
+  - rid: 3927738151219232922
+  - rid: 3927738151219232923
+  - rid: 3927738151219232924
   floats:
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
+  - rid: 3927738151219232925
+  - rid: 3927738151219232926
+  - rid: 3927738151219232927
+  - rid: 3927738151219232928
+  - rid: 3927738151219232929
+  - rid: 3927738151219232930
   ints: []
   references:
     version: 2
     RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
+    - rid: 3927738151219232910
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureCenters
+        value: {x: 0.5, y: 0.5, z: 0.5, w: 0}
+    - rid: 3927738151219232911
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureSizesAndRotations
+        value: {x: 1, y: 1, z: 1, w: 0}
+    - rid: 3927738151219232912
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureParameters
+        value: {x: 0, y: 0, z: 0, w: 0}
+    - rid: 3927738151219232913
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _CustomRenderTextureInfo
+        value: {x: 568, y: 568, z: 1, w: 0}
+    - rid: 3927738151219232914
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Offset
+        value: {x: 0, y: 0, z: 0, w: 0}
+    - rid: 3927738151219232915
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _ProgramTime
+        value: {x: 0.88952065, y: 0, z: 0, w: 0}
+    - rid: 3927738151219232916
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232917
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232918
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232919
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232920
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232921
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232922
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232923
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232924
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232925
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTexturePrimitiveIDs
+        value: 0
+    - rid: 3927738151219232926
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Frequency
+        value: 1
+    - rid: 3927738151219232927
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Amplitude
+        value: -0.01
+    - rid: 3927738151219232928
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Speed
+        value: 40.55
+    - rid: 3927738151219232929
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Power
+        value: 1
+    - rid: 3927738151219232930
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Slider1
+        value: 1
 --- !u!1 &2178125674759976234
 GameObject:
   m_ObjectHideFlags: 0
@@ -1611,7 +2640,7 @@ Transform:
   m_GameObject: {fileID: 2178125674759976234}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3.03695, y: -0.46044, z: -8.09151}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1628,36 +2657,134 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fb9b8d00741416e42b45f918265372b3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Utilities.Animations.DirectMaterialAnimator
+  m_EditorClassIdentifier: Assembly-CSharp::HAMEditor.Animations.DirectMaterialAnimator
   targetMaterial: {fileID: 2100000, guid: a5a32143b53ab0a4c9932c9793a60a98, type: 2}
   vectors:
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
+  - rid: 3927738151219232931
+  - rid: 3927738151219232932
+  - rid: 3927738151219232933
+  - rid: 3927738151219232934
+  - rid: 3927738151219232935
+  - rid: 3927738151219232936
+  - rid: 3927738151219232937
+  - rid: 3927738151219232938
+  - rid: 3927738151219232939
+  - rid: 3927738151219232940
+  - rid: 3927738151219232941
+  - rid: 3927738151219232942
+  - rid: 3927738151219232943
   floats:
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
+  - rid: 3927738151219232944
+  - rid: 3927738151219232945
+  - rid: 3927738151219232946
+  - rid: 3927738151219232947
+  - rid: 3927738151219232948
+  - rid: 3927738151219232949
+  - rid: 3927738151219232950
   ints: []
   references:
     version: 2
     RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
+    - rid: 3927738151219232931
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureCenters
+        value: {x: 0.5, y: 0.5, z: 0.5, w: 0}
+    - rid: 3927738151219232932
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureSizesAndRotations
+        value: {x: 1, y: 1, z: 1, w: 0}
+    - rid: 3927738151219232933
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureParameters
+        value: {x: 0, y: 0, z: 0, w: 0}
+    - rid: 3927738151219232934
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _CustomRenderTextureInfo
+        value: {x: 568, y: 568, z: 1, w: 0}
+    - rid: 3927738151219232935
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232936
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232937
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232938
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232939
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232940
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232941
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232942
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232943
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232944
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Scale
+        value: 15
+    - rid: 3927738151219232945
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTexturePrimitiveIDs
+        value: 0
+    - rid: 3927738151219232946
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Frequency
+        value: 10
+    - rid: 3927738151219232947
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Offset
+        value: 0.88952065
+    - rid: 3927738151219232948
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Amplitude
+        value: 0.02
+    - rid: 3927738151219232949
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Speed
+        value: 15
+    - rid: 3927738151219232950
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Power
+        value: 0.03
 --- !u!114 &6081629235731124051
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1672,39 +2799,167 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Utilities.Animations.DirectMaterialAnimator
   targetMaterial: {fileID: 2100000, guid: 7940448f2265a6c42af9e60e0a750393, type: 2}
   vectors:
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
-  - rid: -2
+  - rid: 3927738151219232843
+  - rid: 3927738151219232844
+  - rid: 3927738151219232845
+  - rid: 3927738151219232846
+  - rid: 3927738151219232847
+  - rid: 3927738151219232848
+  - rid: 3927738151219232849
+  - rid: 3927738151219232850
+  - rid: 3927738151219232851
+  - rid: 3927738151219232852
+  - rid: 3927738151219232853
+  - rid: 3927738151219232854
+  - rid: 3927738151219232855
+  - rid: 3927738151219232856
+  - rid: 3927738151219232857
+  - rid: 3927738151219232858
+  - rid: 3927738151219232859
+  - rid: 3927738151219232860
+  - rid: 3927738151219232861
+  - rid: 3927738151219232862
+  - rid: 3927738151219232863
+  - rid: 3927738151219232864
+  - rid: 3927738151219232865
   floats:
-  - rid: -2
-  - rid: -2
-  - rid: -2
+  - rid: 3927738151219232866
+  - rid: 3927738151219232867
+  - rid: 3927738151219232868
   ints: []
   references:
     version: 2
     RefIds:
-    - rid: -2
-      type: {class: , ns: , asm: }
+    - rid: 3927738151219232843
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _MainTex_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232844
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _MainTex_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232845
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _MainTex_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232846
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Color
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232847
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureCenters
+        value: {x: 0.5, y: 0.5, z: 0.5, w: 0}
+    - rid: 3927738151219232848
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureSizesAndRotations
+        value: {x: 1, y: 1, z: 1, w: 0}
+    - rid: 3927738151219232849
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTextureParameters
+        value: {x: 0, y: 0, z: 0, w: 0}
+    - rid: 3927738151219232850
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _CustomRenderTextureInfo
+        value: {x: 568, y: 568, z: 1, w: 0}
+    - rid: 3927738151219232851
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _MaskTex_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232852
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _MaskTex_TexelSize
+        value: {x: 0.0017605633, y: 0.0017605633, z: 568, w: 568}
+    - rid: 3927738151219232853
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _MaskTex_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232854
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _BiasTex_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232855
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _BiasTex_TexelSize
+        value: {x: 0.0017605633, y: 0.0017605633, z: 568, w: 568}
+    - rid: 3927738151219232856
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _BiasTex_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232857
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232858
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232859
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture2D_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232860
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232861
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232862
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTexture3D_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232863
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_ST
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232864
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_TexelSize
+        value: {x: 1, y: 1, z: 1, w: 1}
+    - rid: 3927738151219232865
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[UnityEngine.Vector4, UnityEngine.CoreModule]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _SelfTextureCube_HDR
+        value: {x: 1, y: 1, z: 0, w: 0}
+    - rid: 3927738151219232866
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Radius
+        value: 0.5
+    - rid: 3927738151219232867
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: CustomRenderTexturePrimitiveIDs
+        value: 0
+    - rid: 3927738151219232868
+      type: {class: 'DirectMaterialAnimator/DirectProperty`2[[System.String, mscorlib],[System.Single, mscorlib]]', ns: HAMEditor.Animations, asm: Assembly-CSharp}
+      data:
+        key: _Radius2
+        value: 1
 --- !u!4 &6203050548406128231
 Transform:
   m_ObjectHideFlags: 0
@@ -1714,7 +2969,7 @@ Transform:
   m_GameObject: {fileID: 8114220732458266350}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3.03695, y: -0.46044, z: -8.09151}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1752,3 +3007,4 @@ SceneRoots:
   - {fileID: 1782006148}
   - {fileID: 1992869049}
   - {fileID: 1473545351}
+  - {fileID: 1790232217}
